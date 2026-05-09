@@ -1,5 +1,9 @@
 # 🏥 SHARP Clinical Trial Matching Agent
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/electro-geek/ClinicalTrialMatchingAgent/main/logo.png" width="300" alt="SHARP Logo">
+</p>
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
 ![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
