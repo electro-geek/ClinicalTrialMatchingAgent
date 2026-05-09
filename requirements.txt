@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+fhirpy
+fastmcp
+jproperties
+pydantic
+google-generativeai
+httpx
